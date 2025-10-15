@@ -1,0 +1,37 @@
+{"time":"2025-10-14T12:36:13.889Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"!info"}
+{"time":"2025-10-14T12:36:46.748Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"!quotes"}
+{"time":"2025-10-14T12:37:04.429Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"! quote"}
+{"time":"2025-10-14T12:37:10.014Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"!quote"}
+{"time":"2025-10-14T12:37:47.497Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"!ai What is cloud computing?"}
+{"time":"2025-10-15T09:15:25.011Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"Hello"}
+{"time":"2025-10-15T09:15:25.997Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"👋 Hello! I'm EvansProBot — try !help for commands."}}
+{"time":"2025-10-15T09:15:37.811Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"!quote"}
+{"time":"2025-10-15T09:15:38.247Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"❓ Unknown command. Use !help"}}
+{"time":"2025-10-15T09:15:48.414Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"!help"}
+{"time":"2025-10-15T09:15:48.837Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"📚 EvansProBot Commands\n!help — show this help\n!info — bot info\n!ai <question> — ask AI\n!stopbot — pause (owner)\n!startbot — resume (owner)\n!ban <jid> — ban user (owner)\n!unban <jid> — unban user (owner)"}}
+{"time":"2025-10-15T09:16:51.357Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"!ai<who created you>-ask AI"}
+{"time":"2025-10-15T09:16:51.845Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"❓ Unknown command. Use !help"}}
+{"time":"2025-10-15T09:37:16.346Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"Hello"}
+{"time":"2025-10-15T09:37:18.328Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"👋 Hello! I'm EvansProBot — try @help for commands."}}
+{"time":"2025-10-15T09:40:30.395Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"@help"}
+{"time":"2025-10-15T09:40:30.931Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"📚 EvansProBot Commands\n@help — show commands\n@info — bot info\n@ai <question> — ask AI\n@quote — random quote\n@viewstatus — force view recent statuses\n@stopbot — pause bot (owner)\n@startbot — resume bot (owner)\n@ban <jid> — ban user (owner)\n@unban <jid> — unban user (owner)"}}
+{"time":"2025-10-15T12:04:35.452Z","direction":"in","chatId":"254768314274@s.whatsapp.net","from":"254768314274@s.whatsapp.net","text":"Yes beb"}
+{"time":"2025-10-15T12:04:38.650Z","chatId":"254768314274@s.whatsapp.net","direction":"out","message":{"text":"⚠️ AI service error — try again later."}}
+{"time":"2025-10-15T12:06:14.991Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"Help"}
+{"time":"2025-10-15T12:06:15.847Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"⚠️ AI service error — try again later."}}
+{"time":"2025-10-15T12:06:34.649Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"@quote"}
+{"time":"2025-10-15T12:06:35.017Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"💡 Success is not final; failure is not fatal."}}
+{"time":"2025-10-15T12:07:00.436Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"@ai help meaning"}
+{"time":"2025-10-15T12:07:02.167Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"⚠️ AI service error — try again later."}}
+{"time":"2025-10-15T12:07:14.352Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"@viewstatus"}
+{"time":"2025-10-15T12:07:15.388Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"No statuses available."}}
+{"time":"2025-10-15T12:07:40.975Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"@quote"}
+{"time":"2025-10-15T12:07:41.954Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"🚀 Every day is a new chance to rise."}}
+{"time":"2025-10-15T12:08:02.089Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"@help"}
+{"time":"2025-10-15T12:08:04.655Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"📚 EvansProBot Commands\n@help — show commands\n@info — bot info\n@ai <question> — ask AI\n@quote — random quote\n@viewstatus — force view recent statuses\n@stopbot — pause bot (owner)\n@startbot — resume bot (owner)\n@ban <jid> — ban user (owner)\n@unban <jid> — unban user (owner)"}}
+{"time":"2025-10-15T12:08:17.130Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"@info"}
+{"time":"2025-10-15T12:08:17.547Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"🤖 EvansProBot (Pro+)\nTime: Wednesday, October 15, 2025 3:08 PM\nMemory chats: 2"}}
+{"time":"2025-10-15T12:32:38.038Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"@info"}
+{"time":"2025-10-15T12:32:39.061Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"🤖 EvansProBot (Pro+)\nTime: Wednesday, October 15, 2025 3:32 PM\nMemory chats: 0"}}
+{"time":"2025-10-15T12:33:47.703Z","direction":"in","chatId":"254797701601@s.whatsapp.net","from":"254797701601@s.whatsapp.net","text":"@ai who created you"}
+{"time":"2025-10-15T12:33:49.803Z","chatId":"254797701601@s.whatsapp.net","direction":"out","message":{"text":"⚠️ AI service error — try again later."}}
