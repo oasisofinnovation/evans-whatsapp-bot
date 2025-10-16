@@ -1,13 +1,10 @@
+# Node.js
 node_modules/
 .env
-.env
-.env
-.env
-.env
-.env
-.env
-.env
 .evn
-.env
-.evn
-.env
+auth_info/
+session.json
+
+# Logs
+logs/
+*.log
