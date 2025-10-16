@@ -98,8 +98,6 @@ async function callOpenAI(chatId, userText) {
     await appendLog(FILES.chat, { chatId, direction: "ai_reply", text: assistant });
     return assistant;
   } catch (err) {
-    console.error("OpenAI error:", err?.response?.data || err?.message || err);
-    return "⚠️ AI service error — try again later.";
   }
 }
 
